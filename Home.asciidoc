@@ -1,0 +1,2 @@
+Welcome to the Calculating-LCM wiki!
+This will help you to calculate LCM using python..
